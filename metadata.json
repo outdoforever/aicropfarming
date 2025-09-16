@@ -1,0 +1,5 @@
+{
+  "name": "AgriMind AI: Crop Recommendation",
+  "description": "An AI-driven decision support system that provides farmers with personalized, science-guided crop advice. By analyzing soil properties, weather, and market trends, it helps increase income, optimize resource use, and promote sustainable agriculture.",
+  "requestFramePermissions": []
+}
